@@ -1,0 +1,23 @@
+ARTESASTORE - SITIO RECONSTRUIDO DESDE CAPTURAS
+================================================
+
+Páginas:
+- index.html       Inicio / landing page
+- catalogo.html    Catálogo con 8 productos en una cuadrícula de 4 columnas en escritorio (dos filas)
+- producto.html    Detalle del producto con 4 comentarios (se duplicaron los 2 comentarios de referencia)
+- nosotros.html    Quiénes somos
+- faq.html         Preguntas frecuentes
+
+Estilos:
+- css/styles.css
+
+Imágenes:
+- assets/
+
+No se utiliza JavaScript. Abre index.html para comenzar y navega mediante el menú.
+Los filtros, controles de galería, cantidad y botones de contacto son elementos visuales o enlaces de demostración;
+no se conectan a un inventario, pasarela de pago ni número real de WhatsApp.
+
+NOTA:
+Las imágenes se recortaron de las capturas proporcionadas, así que su calidad y encuadre dependen de esas
+capturas. Se usaron textos de muestra donde el diseño original mostraba Lorem ipsum o contenido de relleno.
