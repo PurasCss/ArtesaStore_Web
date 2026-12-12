@@ -254,7 +254,7 @@ img {
   content: "";
   position: absolute;
   inset: 0 0 0 29%;
-  background: url("../assets/hero-artesana-wide.jpg") center 25% / cover no-repeat;
+  background: url("../assets/hero-artesana-wide.jpg") center 10% / cover no-repeat;
   opacity: 0.98;
 }
 
